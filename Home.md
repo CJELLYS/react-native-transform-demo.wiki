@@ -99,18 +99,37 @@
 28. [WebTabScreen.js](#WebTabScreen) tabbar web控制
 
 ### G. screensComponents   - - - - - - - - - - - - 信用分及钱包子组件
-### H. App.js - - - - - - - - - - - - 入口文件
-### I. config.js - - - - - - - - - - - - App版本号 热更版本号 接口url 等配置信息控制  
-### J. configureMiddleware.js - - - - - - - - - - - - redux 中间件 action reducer 控制
-### K. configureReducer.js - - - - - - - - - - - - redux reducer 定义的使用
-### L. createStore.js - - - - - - - - - - - - redux  store 定义
-### M. initialState.js - - - - - - - - - - - - redux 初始值配置 
-### N. package.json - - - - - - - - - - - - 三方包管理
+### H. util   - - - - - - - - - - - - 工具函数
+1. captureScreen.js   截图管理  使用   react-native-view-shot  实现
+2. [codePush.js ](#codePush)  使用react-native-code-push  处理热更 
+3. [ColorsConstant.js](ColorsConstant)  颜色管理文件
+4. [connectivity.js](connectivity)   网络连接状态 管理  使用 react-native  NetInfo API 实现 
+5. [DeviceStorage.js](DeviceStorage)    本地文件存储封装  使用 AsyncStorage API 实现
+6. [errorHandler.js](errorHandler)  接口请求 报错提示管理  使用在各个 Reducer中
+7. [GeneralConstant.js](GeneralConstant)  常数文案配置
+8. [global.js](global)  全局变量配置
+9. [iconSets.js](iconSets) svg icon   react-native-vector-icons 配合  IconFont.json 实现  
+10. [installApk.js](installApk)  安卓下载 安装 apk 文件 处理 react-native-fs 实现读取文件  下载文件功能
+11. [LinkRoutes.js](LinkRoutes)  跳转
+12. [native.js](native)  与原生交互通信的函数定义  (ios 
+NativeManager.m文件 )
+13. [queue.js](queue)  
+14. [transit.js](transit)  对请求回来的数据一种表现方式,加强数据的不可变性 
+15. [underscore.js](underscore)  一套完善的函数式编程的接口，让我们更方便地在JavaScript中实现函数式编程
+16. [utils.js](utils) 工具函数
+
+### I. App.js - - - - - - - - - - - - 入口文件
+### J. config.js - - - - - - - - - - - - App版本号 热更版本号 接口url 等配置信息控制  
+### K. configureMiddleware.js - - - - - - - - - - - - redux 中间件 action reducer 控制
+### L. configureReducer.js - - - - - - - - - - - - redux reducer 定义的使用
+### M. createStore.js - - - - - - - - - - - - redux  store 定义
+### N. initialState.js - - - - - - - - - - - - redux 初始值配置 
+### O. package.json - - - - - - - - - - - - 三方包管理
 
 
  
 ## (二). 描述       
-### C. components - - - - - - - - - - - - 公共组件
+### components - - - - - - - - - - - - 公共组件
 #### ApplicationStatus 
  &nbsp; (1). OrdersScreen.js 使用 入口为 tabbar  
  &nbsp; (2). ApplicationStatusScreen.js 入口在'我的'页面
@@ -218,3 +237,38 @@
 #### TitleBarComponent 
 
 #### Toast
+
+###  util   - - - - - - - - - - - - 工具函数
+
+#### GeneralConstant 
+&nbsp; (1). newOrderTabs   订单 顶部tab 配置   
+&nbsp; (2). PERMISSIONS_PAIRS  权限信息配置     
+&nbsp; (3). PERMISSIONS 权限信息配置   
+&nbsp; (4). failedOrdersIds 失败的订单 状态code 码   
+&nbsp; (5). allOrderStatusIds 全部订单 的状态码  使用在 订单 -> 全部 项         unusedStatusIds 未使用的状态   
+&nbsp; (6). CUSTOMERSERVICE_URL 贷款大师客服 h5 链接地址  
+&nbsp; (7). COOKIE_DOMAIN_JDQ 域名 配置地址   
+&nbsp; (8). IMAGE_TYPES 图片类型配置 
+
+#### LinkRoutes 
+&nbsp; (1). handleOpenURL   function  链接参数判断 过滤 指向路由跳转 ; Linking.getInitialURL 本应用被其注册过的外部url调起时  
+&nbsp; (2). handleMsgData   function  处理 推送跳转  链接处理通过 id 请求getMsgStatus接口 处理路由跳转  reqMsgStatus    function 配合使用  
+&nbsp; (3). handleMsgStatus   function 监听 getMsgStatus 状态变化 并将其置空
+
+#### native
+&nbsp; (1). 获取通讯录\联系人信息 getContact   
+&nbsp; (2). 获取定位 getLocation       
+&nbsp; (3). 打开原生webView openWebview  
+&nbsp; (4). 原生登录 login  登录后 SessionId 的获取   
+&nbsp; (5). 应用发布渠道   
+&nbsp; (6). installAPK 安卓平台的包下载安装通信  
+&nbsp; (7). 短信 等获取 
+
+#### queue 
+&nbsp; (1). generateId   function     生成一个随机的id ,1-9的随机数+随机的字符串+当前的日期+随机的字符串 ; 用在给底部tabbar 按钮定义一个id(实际中并没有真正使用)  
+&nbsp; (2). uniqueId   function    生成一个唯一的id       
+&nbsp; (3). queuedActions    function    设置权限管理 添加 add 删除dele 推迟授权 pend  
+
+#### underscore 
+[ 介绍使用](https://www.liaoxuefeng.com/wiki/1022910821149312/1056305537410240 )    
+[ 官网](https://underscorejs.org/)
