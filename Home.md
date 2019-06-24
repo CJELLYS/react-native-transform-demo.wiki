@@ -115,16 +115,16 @@
  &nbsp; (1). OrdersScreen.js 使用 入口为 tabbar  
  &nbsp; (2). ApplicationStatusScreen.js 入口在'我的'页面
  
-#### BottomTabBarButton 底部tabbar 按钮
+#### BottomTabBarButton 
  &nbsp; (1). TabStackNavigator.js 定义使用
  
-#### BtnCountdown 验证码倒计时按钮
+#### BtnCountdown 
  &nbsp; (1). SmsCaptchaModal.js 短信发送  
  &nbsp; (2). DemandCashScreen.js 极速提现 
-#### BtnDepositAccount '存管账户提款'按钮
+#### BtnDepositAccount 
  &nbsp; (1). ApplicationHistoryScreen.js 借款记录列表viewl中 
  &nbsp; (2). LoanPageLoanApplies.js 我的贷款 列表 view 中 
-#### BtnDoneForKeyboard 键盘弹起时 键盘上自定义头部视图
+#### BtnDoneForKeyboard 
  &nbsp; (1). ApplicationStatus.js 我的订单  
  &nbsp; (2). [ModalComponent.js](#ModalComponent)  Modal 弹窗  
  &nbsp; (3). MyProfileAndSubmitProduct.js 资料认证(我的资料) 额度激活 "产品详情"入口 
