@@ -111,11 +111,11 @@
  
 ## (二). 描述       
 ### C. components - - - - - - - - - - - - 公共组件
-#### ApplicationStatus 我的订单 
+#### ApplicationStatus 
  &nbsp; (1). OrdersScreen.js 使用 入口为 tabbar  
  &nbsp; (2). ApplicationStatusScreen.js 入口在'我的'页面
  
-#### BottomTabBarButton 
+#### BottomTabBarButton
  &nbsp; (1). TabStackNavigator.js 定义使用
  
 #### BtnCountdown 
@@ -128,12 +128,12 @@
  &nbsp; (1). ApplicationStatus.js 我的订单  
  &nbsp; (2). [ModalComponent.js](#ModalComponent)  Modal 弹窗  
  &nbsp; (3). MyProfileAndSubmitProduct.js 资料认证(我的资料) 额度激活 "产品详情"入口 
-#### Carousel  轮播图banner
+#### Carousel 
  &nbsp; (1). LoanScreen.js  轮播图banner   
-#### CircularProgress 进度条 
+#### CircularProgress  
  &nbsp; (1). CircularProgressAnimatable.js = >  MyProfileAndSubmitProduct.js 我的资料页 信用分进度条
-#### DetailAddress 填写居住详细地址
-#### FormElements  表单cell 
+#### DetailAddress 
+#### FormElements  
  &nbsp; (1). LoanScreen.js 首页-> LoanPageMemberPromotion.js 贷款总被拒 查一查是否上黑名单 底部身份证姓名等个人信息  
  &nbsp; (2). DetailAddress.js  
  &nbsp; (3). MyContacts.js 我的联系人  
@@ -143,24 +143,25 @@
  &nbsp; (7). DemandCashScreen.js 极速提现页     
  &nbsp; (8). UploadCredentials.js  证件上传  
  
-#### LoanPageLoanApplies  我的贷款 列表 
+#### LoanPageLoanApplies 
  &nbsp; (1). LoanScreen.js 首页->   我的贷款 列表   
  &nbsp; (2). ApplicationStatus.js   我的订单->   列表
 
-#### ListWithPage    KeyboardAwareFlatList 组件封装
+#### ListWithPage  
  &nbsp; (1). LoanPageLoanApplies.js 订单列表   
  &nbsp; (2). ApplicationHistoryScreen.js 借款记录列表  
  &nbsp; (3). NotificationCenter.js 消息中心列表
  
-#### LoanAmountAndTerms 贷款金额及条款
+#### LoanAmountAndTerms 
  &nbsp; (1). ProductList.js 产品列表  表单中 -> 借多少借多久栏 
  &nbsp; (2). MyProfileAndSubmitProduct.js   资料认证(我的资料)  顶部 '激活额度' -> 借多少借多久栏  
 
-#### LoanModalToast  首页modal弹窗组件  未登录引导 新用户引导  拒就赔引导
+#### LoanModalToast 
  &nbsp; (1). [ModalComponent.js](#ModalComponent) 使用定义在 
-####  LoanPageCreditCard   首页 信用分 账单 TopNavs下  '额度申请' 卡片
+####  LoanPageCreditCard   
+ &nbsp; (1). 首页 信用分 账单 TopNavs下  '额度申请' 卡片
 
-####  LoanPageHotLoans  产品推荐列表 
+####  LoanPageHotLoans  
 &nbsp; (1). LoanScreen.js  热门贷款 列表  
 &nbsp; (2). MyProfileAndSubmitProduct.js  专属特权产品  列表    
 &nbsp; (3). ActivateInitialBalance.js 订单状态  产品推荐 列表  
@@ -169,50 +170,51 @@
 &nbsp; (1). LoanScreen.js  个人资料  按钮列表  
 &nbsp; (2). MyProfileAndSubmitProduct.js 基本资料 认证资料 按钮列表  
   
-####  LoanPageRecommends  产品推荐列表
+####  LoanPageRecommends  
 &nbsp; (1). LoanScreen.js   个人资料 上的产品推荐列表 
 &nbsp; (2). MyProfileAndSubmitProduct.js 基本资料 认证资料 底部 专属特权产品 推荐 列表 
 
-####  ModalComponent  Modal 弹窗控制中心   loading 接口弹窗等 
+####  ModalComponent 
 &nbsp; (1). 引用在 RootComponent.js   详细使用请参考 README.md 文档说明 
  
-####  NoticeIcon  消息 按钮
+####  NoticeIcon 
 &nbsp; (1). LoanScreen.js   TitleBar    extraTextOnRight 自定义右边按钮  
 &nbsp; (2). MeScreen.js   renderStickyComponent () 中右边自定义按钮
 
-####  ProvinceCityPicker  城市区域选择组件
+####  ProvinceCityPicker
  &nbsp; (1). 使用在DetailAddress.js 
  
-#### PureInformation 标题左边是圆圈视图
+#### PureInformation
  &nbsp; (1). 使用在 OfflineRepayment.js
    
-#### ProductElements  产品所需资料view  
+#### ProductElements  
  &nbsp; (1). [ProductList.js](#ProductList) 产品列表  
  &nbsp; (2). [LoanPageLoanApplies.js](#LoanPageLoanApplies) 我的贷款 列表  
  
-#### ProductList  产品列表
+#### ProductList 
  &nbsp; (1). ChooseProductsScreen.js 激活额度列表 (首页'批量申请' 入口)    
  &nbsp; (2). MemberProductsScreen.js 解锁特权列表 
 
-#### Reminder 提醒
+#### Reminder 
 &nbsp; (1). 使用在 OfflineRepayment.js
 
-#### RootComponent   组件管理,路由定义 设备授权 上报数据 入口
+#### RootComponent  
 &nbsp; (1). getProps  function  获取当前props  
 &nbsp; (2). stateChanged   StateChanged对象 用来检测路由变化  添加监听 发送监听  删除   
 &nbsp; (3). handleQueuedActions  function  队列权限操作   
 &nbsp; (4). handleForceUpdate function 强制更新
 
-#### SecondaryHeader   左边蓝色竖标签 右边文字描述   最右端按钮提示 
+#### SecondaryHeader  
 &nbsp; (1). 首页中 个人资料\我的贷款\热门贷款 标题提示    
 &nbsp; (2). 我的  我的订单\我的服务 标题提示等   
  
-#### Spinner   loading 状态样式管理 
+#### Spinner  
  使用 react-native-spinkit 实现  存在的问题 是 在 ios 中 loding 不居中  安卓正常 
 
-#### StatusBarComponent 状态栏 管理
+#### StatusBarComponent
 
-#### Tabs  TabContent 订单空模板提示   => 订单 列表空界面
-#### TitleBarComponent  自定义导航栏 各个screen 文件中均有使用 
+#### Tabs  TabContent 
+&nbsp; (1). 订单空模板提示   => 订单 列表空界面
+#### TitleBarComponent 
 
-#### Toast 接口请求状态\自定义提示文案 等弹窗
+#### Toast
