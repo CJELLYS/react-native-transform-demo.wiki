@@ -18,7 +18,7 @@
 
 
 ### C. components  - - - - - - - - - - - - 公共组件
-1. [AlphaPicker.js](#AlphaPicker) 城市分类列表   暂无使用
+1. AlphaPicker.js 城市分类列表   暂无使用
 2. [ApplicationStatus.js](#ApplicationStatus)  我的订单  
 3. [BottomTabBarButton.js](#BottomTabBarButton) TabStackNavigator.js 定义使用
 4. [BtnCountdown.js](#BtnCountdown) 验证码倒计时按钮
@@ -272,3 +272,52 @@ NativeManager.m文件 )
 #### underscore 
 [ 介绍使用](https://www.liaoxuefeng.com/wiki/1022910821149312/1056305537410240 )    
 [ 官网](https://underscorejs.org/)
+
+#### utils 
+&nbsp; (1). postCollectedDataTypes  Object  收集的数据类型配置  
+&nbsp; (2). collectedDataModified 未使用    
+&nbsp; (3). lastCollectedDataTypeModified 未使用  
+&nbsp; (4). regHttp  func   url  http | https 正则匹配  
+&nbsp; (5). validJson function   判断 传入的 字符串是否是 json 格式   
+&nbsp; (6). deepClone function 深拷贝  
+&nbsp; (7). isItValid function 返回传入的数值是否是有效的类型  
+&nbsp; (8). getValue func 根据key值取到对象中的值  
+&nbsp; (9). validateColorFormat func 过滤16进制颜色色值  
+&nbsp; (10). validate  Object   校验 配置  
+```
+ username  func 用户名校验  | email  func 邮箱校验  |  password   repassword   func密码校验  |  phoneR  func 手机号校验 | identity  func 身份证校验 | imgUrl  func   图片链接校验
+```   
+&nbsp; (11). onModal   func    
+```
+ModalComponent 实际运用  具体参照项目README.md 文档描述使用用法 
+```  
+&nbsp; (12). handleRequesting func 接口请求的状态提示    
+&nbsp; (13). mapObjToStr  func 未使用   将对象转换成json字符串  
+&nbsp; (14). handleUserData func 使用  AsyncStorage Api 操作数据存储读取移除等操作  
+&nbsp; (15). handleProps func   action 触发的 props 改变后 获取prop的新值,通过callBack 在告知相关页面 处理  
+&nbsp; (16). transformOrigin func transform 动画 未使用  
+&nbsp; (17). handleAndroidBackBtn func 控制安卓平台下 底部物理返回键操作及提示  
+&nbsp; (18). generateNumbers func 生成一个随机的数并放在数组中返回  
+&nbsp; (19). getCurrentRouteName func 获取当前路由名称  
+&nbsp; (20). clipPhone func 将手机号中间数字替换成 *  
+&nbsp; (21). compareJson 两个 json 对象比较 暂未使用    
+&nbsp; (22). transformAmountPeriod func 将 product 中的时间转换并返回  
+&nbsp; (23). sendToast  func toast 使用   
+&nbsp; (24). requestPermission func 权限获取 设置  
+&nbsp; (25). reqPermissionsModal func 权限设置失败后,需要提醒重新设置的弹窗配置  
+&nbsp; (26). reqPermissionIntegrated func 权限设置获取配合  requestPermission func 使用  
+&nbsp; (27). transformToPermApiNames func 将请求回来的权限名称转大写并过滤本地配置取交集操作,在将新值返回  
+&nbsp; (28). handlePermissionsWithSpecificTypes func  处理具有特定类型的权限 暂未使用   
+&nbsp; (29). handlePermissions func 处理权限   待填写  
+&nbsp; (30). checkContactValue func 检查传入所要填写的信息是否符合条件,不符合的依据特定条件进行筛选赋值并返回符合要求的数据   主要用在用户信息输入  
+&nbsp; (31). handleAmountPeriodChange func 输入框输入的数值金额进行判断是否符合当前的要求不符合要求的toast 弹窗提示 并执行回调   
+&nbsp; (32). evaluatePayback func 未使用  根据 所传进来的贷款金额及日期,在里面添加更多的相关信息并返回    
+&nbsp; (33). resetNavToIndex func 重新设置 路由 跳转为指定的路由内  
+&nbsp; (34). resetUserCredential func 重置用户信息并删除本地存储的sessionId    用在用户退出时的操作    
+&nbsp; (35). sendToLogin func 调用原生登录 登录成功后 执行回调,刷新状态栏,请求获取相关配置信息  以及跳转到指定点击的路由内  goNextRouteAction   
+&nbsp; (36). handlePropSubmitProducts func  文件提交处理  状态提示,提交结果状态提示  submitProducts   并根据相对应的状态跳转到指定页面  
+&nbsp; (37). handleSubmitRecommendsResult func 未使用  app 跳转下载   
+&nbsp; (38). handleDlAndInstallApk  func 安卓环境下 处理url 下载安装   
+&nbsp; (39). verifyIdModule func 校验 id        
+      
+
